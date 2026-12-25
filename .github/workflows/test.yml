@@ -21,7 +21,8 @@ jobs:
         if: startsWith(matrix.os, 'ubuntu')
       - run: |
           echo ">>> Run integration test"
-          yarn && yarn compile && yarn test
+          npm ci
+          npm test
         name: Run Tests
         shell: bash
         env:
